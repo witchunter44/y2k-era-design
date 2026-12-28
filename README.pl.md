@@ -33,7 +33,8 @@ Po lewej gładki wynik, zanim skill nauczył się pikseli. Po prawej wynik po zm
 [`examples/czarna-woda`](examples/czarna-woda) to kompletna strona domowa zmyślonego akwarysty z 1999 roku. Nawigacja jest półką ze słoikami, a licznik gości wodomierzem. Działa też na telefonie.
 
 <p align="center"><img src="docs/jar-fish.gif" alt="Słoik ze skalarem"> <img src="docs/jar-camera.gif" alt="Słoik z kamerą"> <img src="docs/jar-book.gif" alt="Słoik z księgą gości"></p>
-<p align="center"><img src="docs/czarna-woda.png" width="820" alt="Cała strona przykładowa"></p>
+<p align="center"><img src="docs/czarna-woda.gif" width="788" alt="Strona przykładowa w ruchu: falująca woda, pływające ryby i obracająca się koperta"></p>
+<p align="center"><img src="docs/czarna-woda.png" width="788" alt="Ta sama strona w wersji z ramkami"></p>
 
 ## Instalacja
 

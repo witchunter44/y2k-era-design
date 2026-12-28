@@ -33,7 +33,8 @@ Left: smooth output before the skill learned about pixels. Right: after.
 [`examples/czarna-woda`](examples/czarna-woda) is a complete homepage of a fictional aquarium keeper, dated 1999. The navigation is a shelf of specimen jars, the visitor counter is a water meter. It also works on a phone. The page itself is in Polish.
 
 <p align="center"><img src="docs/jar-fish.gif" alt="Jar with an angelfish"> <img src="docs/jar-camera.gif" alt="Jar with a webcam"> <img src="docs/jar-book.gif" alt="Jar with a guestbook"></p>
-<p align="center"><img src="docs/czarna-woda.png" width="820" alt="Full view of the example homepage"></p>
+<p align="center"><img src="docs/czarna-woda.gif" width="788" alt="The example homepage in motion: rippling water, swimming fish and a spinning envelope"></p>
+<p align="center"><img src="docs/czarna-woda.png" width="788" alt="The same page in its version with frames"></p>
 
 ## Install
 
