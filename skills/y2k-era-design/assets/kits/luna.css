@@ -1,0 +1,35 @@
+/* luna.css: window interfaces in the spirit of 2001-2005: saturated blue, green accent, warm beige surfaces.
+   Type: assets/fonts/crisp.css (in 2001 smoothing was off by default). Run bars and buttons through scripts/bake.py --soft.
+   Gradients have 8-14 stops because that is how bitmaps of the time looked: light edge, quick drop, flat middle, a lift at the bottom. */
+:root{--xp-face:#ece9d8;--xp-line:#aca899;--f-tah:"Crisp Narrow 11",Tahoma,"DejaVu Sans Condensed",Verdana,sans-serif;--f-treb:"Crisp Grotesk 13","Trebuchet MS","Fira Sans",sans-serif;--f-frank:"Franklin Gothic Medium","Libre Franklin","Arial Narrow",Arial,sans-serif}
+.xp,.xp *{box-sizing:border-box} .xp{font:11px/13px var(--f-tah);color:#000}
+.xp-window{background:var(--xp-face);border:3px solid #0a51dd;border-top:0;border-radius:8px 8px 0 0;box-shadow:inset 1px 0 #3a86f0,inset -1px 0 #0831a8,2px 2px 6px rgba(0,0,0,.4)}
+.xp-title{height:29px;margin:0 -3px;border-radius:8px 8px 0 0;display:flex;align-items:center;gap:4px;padding:0 5px 0 6px;color:#fff;font:bold 13px/28px var(--f-treb);text-shadow:1px 1px #0a1a66;
+  background:linear-gradient(#0a56d8 0,#3d95ff 4%,#2a86f6 9%,#0b63e6 16%,#0458dc 28%,#0357da 55%,#0460ec 78%,#0567f6 88%,#0458de 95%,#0340b2)}
+.xp-title>span{flex:1;overflow:hidden;white-space:nowrap;text-overflow:ellipsis} .xp-window.inactive .xp-title{background:linear-gradient(#7697e7,#9db9f0 6%,#7f9ee4 20%,#7a96df 80%,#8aa6ea);text-shadow:none;color:#d8e4f8}
+.xp-tb{width:21px;height:21px;border:1px solid #fff;border-radius:3px;padding:0;color:#fff;background:radial-gradient(circle at 25% 15%,#8fb6ff,transparent 45%),linear-gradient(135deg,#5a8ff5,#1c55d8 55%,#1a49bd);display:grid;place-items:center}
+.xp-tb.close{background:radial-gradient(circle at 25% 15%,#ffc9b3,transparent 45%),linear-gradient(135deg,#f08a66,#d9431c 55%,#b8300e)} .xp-tb:hover{filter:brightness(1.15)} .xp-tb:active{filter:brightness(.8)}
+.xp-btn{font:11px/13px var(--f-tah);min-width:75px;height:23px;padding:0 10px;color:#000;border:1px solid #003c74;border-radius:3px;background:linear-gradient(#fff,#f3f2ea 45%,#ece9d8 86%,#d6d0c5)}
+.xp-btn:hover{box-shadow:inset 0 1px #fff0cf,inset 0 2px #fdd889,inset 1px 0 #fbc761,inset -1px 0 #fbc761,inset 0 -2px #e59700} .xp-btn:active{background:linear-gradient(#cdcac3,#e3e3db 8%,#e5e5de 94%,#f2f2f1)}
+.xp-btn.default,.xp-btn:focus-visible{outline:0;box-shadow:inset 0 1px #cee7ff,inset 0 2px #98b8ea,inset 1px 0 #bcd4f6,inset -1px 0 #bcd4f6,inset 0 -2px #89ade4}
+.xp-field{font:11px/13px var(--f-tah);height:21px;padding:2px 4px;border:1px solid #7f9db9;background:#fff;border-radius:0}
+.xp-group{border:1px solid #d0d0bf;border-radius:4px;padding:8px 10px 10px;margin:0 0 8px} .xp-group>legend{color:#0046d5;padding:0 3px}
+.xp-tabs{display:flex;padding-left:2px;gap:0;margin-bottom:-1px;position:relative} .xp-tabs>button{font:11px/13px var(--f-tah);height:20px;padding:2px 8px 3px;margin-top:2px;border:1px solid #919b9c;border-radius:3px 3px 0 0;background:linear-gradient(#fff,#f3f1e6 60%,#e6e2d1)}
+.xp-tabs>[aria-selected=true]{height:22px;margin-top:0;background:#fcfcfe;border-bottom-color:#fcfcfe;box-shadow:inset 0 2px #ffc73c;border-top-color:#e68b2c;position:relative} .xp-page{border:1px solid #919b9c;background:#fcfcfe;padding:10px}
+.xp-progress{height:15px;border:1px solid #686868;border-radius:4px;padding:2px;background:linear-gradient(#c3c3c3,#fff 30%,#fff 70%,#dcdcdc);overflow:hidden}
+.xp-progress>i{display:block;height:100%;background:repeating-linear-gradient(90deg,transparent 0 8px,#fff 8px 10px),linear-gradient(#bdf0b7,#4bd63f 40%,#2ec321 55%,#a0eb98)}
+/* program menu and toolbar */
+.xp-menu{display:flex;gap:0;padding:1px 0;background:var(--xp-face)} .xp-menu>button{font:inherit;border:0;background:none;padding:3px 7px} .xp-menu>button:hover{background:#316ac5;color:#fff}
+.xp-tools{display:flex;align-items:center;gap:2px;padding:3px 5px;border-top:1px solid #fff;border-bottom:1px solid #d8d2bd;background:linear-gradient(#f7f6f0,#ece9d8)} .xp-tools>button{font:inherit;display:flex;align-items:center;gap:4px;border:1px solid transparent;border-radius:3px;background:none;padding:4px 6px} .xp-tools>button:hover{border-color:#cecbb9;background:linear-gradient(#fdfdfb,#efeee6)}
+/* task pane: lighter blue at the top, turning violet downwards */
+.xp-panel{width:210px;padding:12px;background:linear-gradient(#7ba2e7,#6375d6)} .xp-tasks{margin-bottom:14px}
+.xp-tasks>h3{margin:0;height:25px;padding:0 10px;font:bold 11px/25px var(--f-tah);color:#215dc6;border-radius:4px 4px 0 0;background:linear-gradient(90deg,#fff,#c6d3f7)}
+.xp-tasks.main>h3{color:#fff;background:linear-gradient(90deg,#225ada,#428eff)} .xp-tasks>div{border:1px solid #fff;border-top:0;background:#d6dff7;padding:9px 11px} .xp-tasks a{color:#215dc6;text-decoration:none;display:flex;gap:6px;align-items:center;padding:3px 0} .xp-tasks a:hover{text-decoration:underline;color:#428eff}
+/* taskbar: stops measured on a 26 px screenshot */
+.xp-taskbar{height:30px;display:flex;align-items:stretch;color:#fff;background:linear-gradient(#3976df 0,#448bf0 4%,#3681e6 9%,#2c6bde 14%,#255ed8 20%,#2259d4 30%,#2357d5 42%,#245edc 62%,#2461df 86%,#1d4fc0 96%,#1941a5)}
+.xp-start{border:0;color:#fff;font:italic bold 18px/28px var(--f-frank);padding:0 24px 0 10px;border-radius:0 12px 12px 0;text-shadow:1px 1px 2px rgba(0,0,0,.7);display:flex;align-items:center;gap:6px;box-shadow:inset 0 2px 2px #7fd07a,inset -2px -1px 4px #0b4a0c,2px 0 4px rgba(0,0,30,.5);background:linear-gradient(#1b591b,#4aa648 8%,#288521 22%,#138521 45%,#178f25 70%,#1a8d1e 88%,#14661a)}
+.xp-task{flex:0 1 160px;margin:3px 1px 2px 4px;border:0;border-radius:3px;color:#fff;font:11px/13px var(--f-tah);text-align:left;padding:0 8px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;background:linear-gradient(#6aa6fb,#3f86f1 12%,#3a80ee 80%,#2f72df);box-shadow:inset 0 1px #8dbcff,inset -1px -1px #1f56b8}
+.xp-task[aria-pressed=true]{background:#1e52b7;box-shadow:inset 1px 1px 2px #0c2a6b} .xp-tray{margin-left:auto;padding:0 12px;display:flex;align-items:center;gap:6px;border-left:1px solid #092e51;box-shadow:inset 1px 0 #18bbff;background:linear-gradient(#155a67 0,#29a9f9 5%,#169eea 11%,#0e89df 25%,#0e8ae7 48%,#0d8dea 78%,#0996ec 90%,#0b5cb4)}
+.xp-balloon{position:relative;background:#ffffe1;border:1px solid #000;border-radius:7px;padding:9px 12px;max-width:300px;box-shadow:2px 2px 4px rgba(0,0,0,.35)} .xp-balloon b{display:block;margin-bottom:3px}
+.xp-balloon::after{content:"";position:absolute;right:22px;bottom:-16px;width:18px;height:17px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='17'%3E%3Cpath d='M.5 0L17.500 16.500V0z' fill='%23ffffe1'/%3E%3Cpath d='M.5 0L17.500 16.500V0' fill='none' stroke='%23000'/%3E%3C/svg%3E")}
+@media (max-width:640px){.xp{--f-tah:"Crisp Narrow 13",Tahoma,sans-serif;font:13px/18px var(--f-tah)}.xp-btn,.xp-field,.xp-tasks>h3,.xp-tabs>button,.xp-task{font-size:13px}.xp-btn,.xp-field{height:40px}.xp-panel{width:100%}.xp-tasks a{padding:9px 0}.xp-tb{width:34px;height:34px}.xp-title{height:42px;line-height:40px}}

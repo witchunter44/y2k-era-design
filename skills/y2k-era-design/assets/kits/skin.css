@@ -1,0 +1,53 @@
+/* skin.css: small programs with a skin, 1998-2005
+   Two schools on a shared layout:
+     .sk-px      bitmap skin (dark metal, display with green type, shading in 1 px steps)
+     .sk-chrome  "modern" skin (silver case, black outline, white light, blue glass)
+   Type: assets/fonts/crisp.css + Silkscreen. Run the finished skin through scripts/bake.py: gradients become a dithered bitmap.
+   Draw everything at 1:1 and enlarge the whole window: .x2{zoom:2}. 1 px steps should stay 1 px steps. */
+.sk{--f-px:"Silkscreen PL","Silkscreen",Tahoma,sans-serif;--f-ui:"Crisp Narrow 11",Tahoma,"DejaVu Sans Condensed",sans-serif;box-sizing:border-box;position:relative;user-select:none;font:11px/13px var(--f-ui)}
+.sk *{box-sizing:border-box} .sk button{font:inherit;padding:0;margin:0;cursor:default;border-radius:0} .x2{zoom:2}
+.sk button:focus-visible,.sk input:focus-visible{outline:1px dotted #fff;outline-offset:-3px}
+
+/* ===== bitmap ===== */
+.sk-px{--m0:#0b0d14;--m1:#1f2230;--m2:#262a3b;--m3:#353a50;--m4:#5b617a;--z1:#ffefa6;--z2:#d4bd7b;--z3:#8f7a3e;--lcd:#00e000;--lcd2:#0a3a0a;
+  background:linear-gradient(90deg,var(--m1),var(--m2) 12%,var(--m3) 50%,var(--m2) 88%,var(--m1));color:var(--lcd);border:1px solid var(--m0);box-shadow:inset 1px 1px var(--m4),inset -1px -1px #12141d;padding:0 5px 5px}
+.sk-px .title{height:14px;margin:0 -4px 3px;display:flex;align-items:center;gap:4px;padding:0 4px;color:#e8ebf5;font:bold 8px/14px var(--f-px);letter-spacing:.5px}
+.sk-px .title::before,.sk-px .title::after{content:"";flex:1;height:6px;background:linear-gradient(var(--z1) 1px,var(--z3) 1px 2px,transparent 2px 4px,var(--z1) 4px 5px,var(--z3) 5px)}
+.sk-px .title::before{order:0} .sk-px .title>b{order:1;font-weight:400} .sk-px .title::after{order:2} .sk-px .title>button{order:3}
+.sk-px .title>button{width:9px;height:9px;border:1px solid var(--m0);background:linear-gradient(135deg,var(--z1),var(--z3))}
+.sk-px .screen{background:linear-gradient(90deg,#000 1px,transparent 1px) 0 0/2px 2px,linear-gradient(#10220f 1px,#000 1px) 0 0/2px 2px;border:1px solid;border-color:#0b0d14 var(--m4) var(--m4) #0b0d14;color:var(--lcd);font:8px/10px var(--f-px)}
+.sk-px .digits{font:16px/18px var(--f-px);color:var(--lcd)}
+.sk-px .key{height:18px;min-width:22px;color:#39455a;border:1px solid var(--m0);background:linear-gradient(#effdff 0 1px,#d4e5e9 1px 2px,#bccdd5 2px 60%,#a4b4c2 60% 85%,#758090 85% 93%,#425061 93%);box-shadow:inset 1px 0 #effdff,inset -1px 0 #6c7a8c}
+.sk-px .key:active,.sk-px .key[aria-pressed=true]{background:linear-gradient(#425061 0 1px,#8494a5 1px 3px,#a4b4c2 3px 80%,#c7d8e0 80%);box-shadow:inset 1px 0 #425061}
+.sk-px .toggle{height:12px;padding:0 5px 0 13px;font:8px/10px var(--f-px);color:#26303f;position:relative;border:1px solid var(--m0);background:linear-gradient(#effdff 0 1px,#c7d8e0 1px 60%,#94a5b7 60% 90%,#425061 90%)}
+.sk-px .toggle::before{content:"";position:absolute;left:4px;top:3px;width:5px;height:4px;background:#17301a;box-shadow:inset 1px 1px #0b160d}
+.sk-px .toggle[aria-pressed=true]::before{background:#00e000;box-shadow:inset 1px 1px #aaffaa}
+.sk-px .slider{appearance:none;width:100%;height:10px;background:linear-gradient(#0b0d14 0 1px,#3a3a5b 1px 3px,#2a2a41 3px 7px,#5b617a 7px 8px,transparent 8px) 0 1px/100% 8px no-repeat;margin:0}
+.sk-px .slider::-webkit-slider-thumb{appearance:none;width:29px;height:10px;border:1px solid var(--m0);background:linear-gradient(90deg,transparent 45%,#6e5a22 45% 52%,transparent 52%),linear-gradient(var(--z1) 0 1px,var(--z2) 1px 60%,var(--z3) 60%)}
+.sk-px .slider::-moz-range-thumb{width:27px;height:8px;border:1px solid var(--m0);border-radius:0;background:linear-gradient(var(--z1) 0 1px,var(--z2) 1px 60%,var(--z3) 60%)}
+.sk-px .list{background:#000;color:var(--lcd);border:1px solid;border-color:#0b0d14 var(--m4) var(--m4) #0b0d14;font:11px/13px "Crisp Grotesk 11",Arial,"Liberation Sans",sans-serif;margin:0;padding:2px 3px;list-style:none}
+.sk-px .list li{display:flex;justify-content:space-between;gap:8px;white-space:nowrap} .sk-px .list li>span:first-child{overflow:hidden;text-overflow:clip}
+.sk-px .list [aria-current]{color:#fff} .sk-px .list [aria-selected=true]{background:#0000c6}
+.sk-px .spectrum{display:flex;align-items:flex-end;gap:1px;height:16px}
+.sk-px .spectrum i{width:3px;background:linear-gradient(to top,#188400 0 2px,#29ce10 2px 6px,#bdde29 6px 9px,#d6b521 9px 11px,#d66600 11px 13px,#ef3110 13px) 0 100%/100% 16px no-repeat}
+
+/* ===== chrome ===== */
+.sk-chrome{--s1:#ffffff;--s2:#e3e6ec;--s3:#cdd1d9;--s4:#afb5c1;--s5:#6b7382;--scr1:#0a2b6a;--scr2:#26447e;--scr3:#7689b1;--scrt:#e8f0ff;
+  color:#10131a;background:linear-gradient(#fff 0 1px,#d8dbdf 1px,#f9f9fb 14px,#e7e7ed 16px,#cfd1db 60%,#b5bbc7 calc(100% - 2px),#5c6471);border:1px solid #000;border-radius:6px 6px 4px 4px;box-shadow:inset 1px 0 #fff,inset -1px 0 #989fac;padding:0 7px 7px}
+.sk-chrome .title{height:17px;margin:0 -7px;border-bottom:1px solid #000;border-radius:5px 5px 0 0;padding:0 5px;display:flex;align-items:center;gap:6px;color:#e3e7f0;font:8px/16px var(--f-px);background:linear-gradient(#b3b9c9 0 1px,#6b778f 1px 2px,#586481 2px 3px,#3c4b6a 3px 4px,#141f3d 45%,#243559 75%,#354567 88%,#1c2c52)}
+.sk-chrome .title>b{order:1;font-weight:400} .sk-chrome .title::after{order:2} .sk-chrome .title>button{order:3} .sk-chrome .title::before,.sk-chrome .title::after{content:"";flex:1;height:5px;background:linear-gradient(#9ba3b5 0 1px,#000 1px 2px,transparent 2px 3px,#9ba3b5 3px 4px,#000 4px)}
+.sk-chrome .title>button{width:10px;height:9px;border:1px solid #000;border-radius:1px;background:linear-gradient(#fff,#8c93a1)}
+.sk-chrome .menu{font:11px/17px var(--f-ui);display:flex;gap:16px;padding:1px 2px;color:#000} .sk-chrome .menu u{text-decoration:underline}
+.sk-chrome .screen{position:relative;border:1px solid #000;border-radius:5px;color:var(--scrt);overflow:hidden;box-shadow:0 1px #fff,inset 0 1px #bdceee,inset 0 2px var(--scr3),inset 1px 0 #48649b,inset -1px 0 #48649b;
+  background:linear-gradient(rgba(189,206,238,.55),rgba(82,109,160,.42) 22%,rgba(82,109,160,0) 48%,rgba(0,0,0,.18) 80%,rgba(118,137,177,.45)),repeating-linear-gradient(var(--scr1) 0 1px,var(--scr2) 1px 2px)}
+.sk-chrome .digits{font:16px/20px var(--f-px);text-shadow:0 0 3px rgba(200,220,255,.7)}
+.sk-chrome .round{width:26px;height:26px;border-radius:50%!important;border:1px solid #000;color:#26447e;background:radial-gradient(circle at 50% 118%,#fff 0 22%,transparent 60%),radial-gradient(ellipse 62% 40% at 50% 20%,#fff 60%,rgba(255,255,255,0) 100%),linear-gradient(#f4f6fa,#9aa2b0 52%,#7c8492 55%,#c5cbd6);box-shadow:0 1px #fff,0 -1px #989fac}
+.sk-chrome .round.big{width:32px;height:32px} .sk-chrome .round:active{filter:brightness(.82)}
+.sk-chrome .pill{height:17px;padding:0 9px 1px;border:1px solid #000;border-radius:8px!important;background:linear-gradient(#fff 0 2px,#f4f5f8 45%,#c9cdd7 80%,#8c93a1);box-shadow:0 1px #fff;font:11px/13px var(--f-ui);color:#000}
+.sk-chrome .pill[aria-pressed=true]{background:linear-gradient(#7689b1 0 1px,#1c3d7d 45%,#26447e 80%,#6f8bb9);color:#fff}
+.sk-chrome .slider{appearance:none;width:100%;height:14px;margin:0;background:linear-gradient(#000 0 1px,#5c6471 1px 2px,#c9cdd7 2px 4px,#000 4px 5px,#fff 5px 6px,transparent 6px) 0 4px/100% 6px no-repeat}
+.sk-chrome .slider::-webkit-slider-thumb{appearance:none;width:30px;height:12px;border:1px solid #000;border-radius:6px;background:linear-gradient(#fff,#cfd1db 50%,#8c93a1)}
+.sk-chrome .slider::-moz-range-thumb{width:28px;height:10px;border:1px solid #000;border-radius:6px;background:linear-gradient(#fff,#cfd1db 50%,#8c93a1)}
+.sk-chrome .list{list-style:none;margin:0;padding:3px 0;border:1px solid #000;background:#1c3d7d;color:#fff;font:11px/15px var(--f-ui);box-shadow:0 1px #fff,inset 0 1px #0e244e}
+.sk-chrome .list li{display:flex;justify-content:space-between;gap:8px;padding:0 6px;white-space:nowrap} .sk-chrome .list [aria-current]{background:#6f8bb9;color:#dfe8fb}
+@media (max-width:640px){.x2{zoom:1}.x2>.sk{width:100%!important;max-width:calc(100vw - 16px)}.sk-px .key{height:30px;min-width:34px}.sk .list,.sk .list li{font:13px/22px "Crisp Grotesk 13",Arial,sans-serif}.sk-chrome .round{width:40px;height:40px}.sk-chrome .round.big{width:48px;height:48px}.sk-chrome .pill,.sk-px .toggle{height:30px}}

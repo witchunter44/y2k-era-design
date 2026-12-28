@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CZARNA WODA - akwarystyczna strona Tomka</title>
+<script src="ostrosc.js"></script>
+<link rel="stylesheet" href="web1999.css">
+<style>
+@font-face{font-family:"Ostry Sans 10";font-weight:400;src:url(f/ostry-sans-10.woff2) format("woff2")}
+@font-face{font-family:"Ostry Sans 10";font-weight:700;src:url(f/ostry-sans-10-b.woff2) format("woff2")}
+@font-face{font-family:"Ostry Sans 11";font-weight:400;src:url(f/ostry-sans-11.woff2) format("woff2")}
+@font-face{font-family:"Ostry Sans 11";font-weight:700;src:url(f/ostry-sans-11-b.woff2) format("woff2")}
+@font-face{font-family:"Ostry Sans 13";font-weight:400;src:url(f/ostry-sans-13.woff2) format("woff2")}
+@font-face{font-family:"Ostry Sans 13";font-weight:700;src:url(f/ostry-sans-13-b.woff2) format("woff2")}
+@font-face{font-family:"Ostry Sans 15";font-weight:400;src:url(f/ostry-sans-15.woff2) format("woff2")}
+@font-face{font-family:"Ostry Sans 15";font-weight:700;src:url(f/ostry-sans-15-b.woff2) format("woff2")}
+@font-face{font-family:"Ostry Waski 11";font-weight:400;src:url(f/ostry-waski-11.woff2) format("woff2")}
+@font-face{font-family:"Ostry Waski 11";font-weight:700;src:url(f/ostry-waski-11-b.woff2) format("woff2")}
+@font-face{font-family:"Ostry Waski 13";font-weight:400;src:url(f/ostry-waski-13.woff2) format("woff2")}
+@font-face{font-family:"Ostry Waski 13";font-weight:700;src:url(f/ostry-waski-13-b.woff2) format("woff2")}
+@font-face{font-family:"Ostry Gro 12";font-weight:400;src:url(f/ostry-gro-12.woff2) format("woff2")}
+@font-face{font-family:"Ostry Gro 12";font-weight:700;src:url(f/ostry-gro-12-b.woff2) format("woff2")}
+@font-face{font-family:"Ostry Gro 13";font-weight:400;src:url(f/ostry-gro-13.woff2) format("woff2")}
+@font-face{font-family:"Ostry Gro 13";font-weight:700;src:url(f/ostry-gro-13-b.woff2) format("woff2")}
+@font-face{font-family:"Ostry Gro 16";font-weight:400;src:url(f/ostry-gro-16.woff2) format("woff2")}
+@font-face{font-family:"Ostry Gro 16";font-weight:700;src:url(f/ostry-gro-16-b.woff2) format("woff2")}
+@font-face{font-family:"Silkscreen PL";src:url(a/Silkscreen-Regular.woff2)}
+:root{color-scheme:light;--tlo:#ddcfa6;--pas:#336666;--linia:#996633;--tk:11px/16px var(--t11)}
+:root[data-lit="13"]{--tk:13px/19px var(--t13)} :root[data-lit="15"]{--tk:15px/22px var(--t15)}
+body{background:#663322 url(a/drewno.gif)}
+.ramki{grid-template:"g g" 110px "l t" minmax(0,1fr)/160px minmax(0,1fr)}
+.ramki>.gora{overflow:hidden;margin:0;background:url(a/drewno.gif)} .ramki>.lewa,.ramki>.tresc{will-change:transform}
+.baner{display:block;width:640px;height:110px}
+.miernik{position:absolute;right:0;top:0;width:190px;height:110px;background:url(a/wodomierz.gif)}
+.miernik .licznik{position:absolute;left:48px;top:43px;border-color:#666 #ccc #ccc #666}
+.miernik b{position:absolute;left:88px;top:67px;width:14px;height:14px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' shape-rendering='crispEdges'%3E%3Cpath d='M7 0l1 5 5-2-3 4 3 4-5-2-1 5-1-5-5 2 3-4-3-4 5 2z' fill='%23cc0000'/%3E%3C/svg%3E");animation:wir 3s steps(8) infinite}
+@keyframes wir{to{transform:rotate(360deg)}}
+.lewa{background:url(a/drewno.gif)} .stopa .miernik{display:none}
+.lewa a{display:block;width:156px;height:93px;background-image:var(--c);text-decoration:none}
+.lewa a:focus-visible,.lewa a[aria-current]{background-image:var(--j)} @media (hover:hover){.lewa a:hover{background-image:var(--j)}}
+.lewa a:focus-visible{outline:1px dotted #fff;outline-offset:-3px}
+.lewa a i{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.tresc{background:#ddcfa6 url(a/piasek.gif);font:var(--tk)}
+.belka{display:flex;justify-content:flex-end;align-items:center;gap:5px;padding:4px 8px;font:10px/13px var(--t10);color:#331100}
+.belka .b98{min-width:22px;padding:2px 6px 3px} .belka [data-p]{font-weight:bold} .belka [data-p="13"]{font:bold 13px/16px var(--a13)} .belka [data-p="15"]{font:bold 16px/18px var(--a16)} .belka .b98[aria-pressed=true]{border-color:#000 #fff #fff #000;box-shadow:inset 1px 1px #808080}
+.str{padding:0 14px 14px;max-width:800px} .str[hidden]{display:none} .str h1{margin:0 0 8px;line-height:0}
+.dwie{display:grid;grid-template-columns:minmax(0,1fr) 172px;gap:14px;align-items:start;margin-bottom:12px} .dwie>*{margin-bottom:0}
+.t{width:100%;border:1px solid #663300;border-collapse:separate;border-spacing:0;background:#ffffcc;margin:0 0 12px;font:var(--tk)}
+.t tr>:first-child{border-left:0} .t caption{background:#336666;color:#ffffcc;font:bold 12px/16px var(--a12);text-align:left;padding:2px 7px;border:1px solid #663300;border-bottom:0;box-shadow:inset 1px 1px #669999,inset -1px -1px #003333}
+.t th{background:#ffcc66;text-align:left} .t th,.t td{border:solid #cc9966;border-width:1px 0 0 1px;padding:3px 6px;vertical-align:top} .t td img{margin-right:2px}
+.t .nr{white-space:nowrap;color:#663300} .fot{border:1px solid #331100;display:block}
+.pole1{background:#ffffcc;border:1px solid #663300;padding:8px 11px;margin:0 0 12px} .pole1 p:last-child{margin:0}
+.kam{background:#c0c0c0;padding:5px;border:1px solid;border-color:#fff #000 #000 #fff;box-shadow:inset 1px 1px #dfdfdf,inset -1px -1px #808080;font:11px/15px var(--o11);color:#000}
+.kam canvas{display:block;border:1px solid;border-color:#808080 #fff #fff #808080;background:#1a0701} .kam p{margin:5px 2px 2px} .kam .rz{display:flex;gap:5px;flex-wrap:wrap;margin-top:5px;align-items:center}
+.uwaga{background:#331100;color:#ffcc00;font:bold 12px/20px var(--a12);border:1px solid;border-color:#1a0701 #cc9966 #cc9966 #1a0701;margin:0 0 12px}
+.wpis{border-top:1px solid #cc9966;padding:7px 0 2px} .wpis:first-child{border:0} .wpis b{color:#990000}
+label{display:inline-block} .fm{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 8px;align-items:center} .fm textarea{resize:vertical}
+.wyn{font:16px/20px "Silkscreen PL",monospace;background:#99aa88;color:#112200;padding:6px 8px;border:2px solid;border-color:#666 #fff #fff #666;margin:8px 0}
+.tak{color:#006600;font-weight:bold} .nie{color:#990000}
+.stopa{border-top:1px solid #996633;box-shadow:0 1px #fff inset;margin-top:6px;padding-top:8px;font:10px/14px var(--t10);text-align:center;color:#331100} .stopa img{margin:5px 2px}
+.stopa span{display:inline-block}
+.ring{text-align:center} .ring button{margin:3px}
+dialog{padding:2px;width:330px;max-width:92vw;font:11px/15px var(--o11)} dialog::backdrop{background:none}
+dialog h2{margin:0;padding:3px 5px;font:bold 11px/13px var(--o11);color:#fff;background:#000080} dialog div{padding:14px 12px 10px;display:grid;grid-template-columns:32px 1fr;gap:12px} dialog p{text-align:center;margin:0 0 9px}
+@media (min-width:641px){.bez .ramki{display:block;height:auto;max-width:800px} .bez .ramki>*{overflow:visible} .bez .ramki>.gora{height:110px} .bez .lewa{display:flex;flex-wrap:wrap;border:0}}
+@media (max-width:640px){
+ :root{--tk:15px/22px var(--t15)} :root[data-lit="11"]{--tk:13px/19px var(--t13)} :root[data-lit="15"]{--tk:16px/23px var(--a16)}
+ .ramki>.gora{height:auto;background:#1a0701} .baner{width:390px;height:82px;margin:0 auto;object-fit:cover;max-width:100%} .gora>.miernik{display:none}
+ .lewa{display:flex;flex-wrap:wrap;justify-content:center} .lewa a{width:88px;height:69px;background-image:var(--mc);background-repeat:no-repeat;position:relative} .lewa a[aria-current]{background-image:var(--mj)} @media (hover:hover){.lewa a:hover{background-image:var(--mj)}}
+ .lewa a i{clip-path:none;width:86px;height:16px;left:1px;top:52px;background:#e6dab0;border:1px solid;border-color:#fff8dc #7a5a2a #7a5a2a #fff8dc;color:#221100;font:normal 11px/14px var(--o11);text-align:center} .lewa a[aria-current] i{background:#ffffcc;color:#990000}
+ .stopa .miernik{display:block;position:relative;margin:4px auto 0;background-color:#663322}
+ .dwie{grid-template-columns:minmax(0,1fr)} .kam{width:max-content;max-width:100%} form.kam{width:auto} .kam canvas{width:320px;height:240px;max-width:100%} .belka{font:13px/16px var(--o13)} .belka .b98{min-width:40px} .belka .bezr{display:none} .fm{grid-template-columns:minmax(0,1fr)} .stopa{font:13px/18px var(--t13)}
+ .ryby,.ryby tbody,.ryby caption{display:block} .ryby thead{display:none} .ryby tr{display:grid;grid-template-columns:124px 1fr 1fr 1fr;border-bottom:3px solid #996633} .ryby tr:last-child{border:0} .ryby td{border-width:0 0 1px!important} .ryby td:nth-child(2){grid-column:2/5} .ryby td:nth-child(n+3){font:13px/17px var(--t13);border:0!important;padding-top:3px} .ryby td:nth-child(3){grid-column:1/2} .ryby td:nth-child(5){grid-column:3/5} .ryby td[data-l]::before{content:attr(data-l) " "}
+}
+@media (prefers-reduced-motion:reduce){.miernik b{animation:none}}
+.sl0{--c:url(a/s00.gif);--j:url(a/s01.gif);--mc:url(a/m00.gif);--mj:url(a/m01.gif)}.sl1{--c:url(a/s10.gif);--j:url(a/s11.gif);--mc:url(a/m10.gif);--mj:url(a/m11.gif)}.sl2{--c:url(a/s20.gif);--j:url(a/s21.gif);--mc:url(a/m20.gif);--mj:url(a/m21.gif)}.sl3{--c:url(a/s30.gif);--j:url(a/s31.gif);--mc:url(a/m30.gif);--mj:url(a/m31.gif)}.sl4{--c:url(a/s40.gif);--j:url(a/s41.gif);--mc:url(a/m40.gif);--mj:url(a/m41.gif)}.sl5{--c:url(a/s50.gif);--j:url(a/s51.gif);--mc:url(a/m50.gif);--mj:url(a/m51.gif)}.sl6{--c:url(a/s60.gif);--j:url(a/s61.gif);--mc:url(a/m60.gif);--mj:url(a/m61.gif)}.cy{background-image:url(a/cyfry.gif)}.cz{background-image:url(a/cyfryc.gif)}
+@media (prefers-reduced-motion:reduce){.lewa a[aria-current]{background-image:var(--c);box-shadow:inset 0 0 0 2px #ffcc66}}
+</style></head>
+<body>
+<div class="ramki">
+<header class="gora"><picture><source media="(max-width:640px)" srcset="a/banerm.gif"><img class="baner" src="a/baner.gif" alt="Czarna Woda, akwarystyczna strona Tomka z Sieradza"></picture><div class="miernik" role="img"></div></header>
+<nav class="lewa p98" aria-label="Słoiki, czyli działy"></nav>
+<main class="tresc p98" tabindex="-1">
+<div class="belka">Litery: <button class="b98" data-p="11" aria-label="Małe litery">A</button><button class="b98" data-p="13" aria-label="Średnie litery">A</button><button class="b98" data-p="15" aria-label="Duże litery">A</button> <button class="b98 bezr" id="bezr">Wersja bez ramek</button></div>
+
+<section class="str" id="start"><h1><img src="a/t0.gif" alt="Witam nad czarną wodą!"></h1>
+<div class="uwaga przew"><span>Niedziela, 24 października: giełda akwarystyczna w Łodzi. Będę miał młode kiryski i dwa worki liści dębu. Szukajcie chłopaka w zielonym polarze!</span></div>
+<div class="dwie"><div>
+<div class="pole1"><p>Nazywam się Tomek, mam 19 lat i od siedmiu lat trzymam ryby z rzek, w których woda ma kolor <b>mocnej herbaty</b>. Barwią ją garbniki z liści i korzeni, a nie brud, chociaż mama do dziś mi nie wierzy.</p><p>Zebrałem tu wszystko, czego się nauczyłem: jakie ryby pasują do takiego akwarium, skąd wziąć <a href="#liscie">liście</a> i jak nie przesadzić z szyszkami.</p><p>Po stronie chodzi się, klikając w <b>słoiki na półce</b>. Jasny słoik to dział, w którym właśnie jesteś.</p></div>
+<table class="t"><caption>Co nowego</caption><tr><td class="nr">17.10.1999</td><td><img src="a/nowe.gif" alt="Nowe"> <a href="#ryby">Kirysek Adolfa</a>. Ikra była już dwa razy i dwa razy zjadły ją neony.</td></tr><tr><td class="nr">3.10.1999</td><td><a href="#kalkulator">Kalkulator</a> liczy teraz także szyszki.</td></tr><tr><td class="nr">12.09.1999</td><td><a href="#kamera">Kamera!</a> Pożyczona od Pawła, więc nie wiem, na jak długo.</td></tr><tr><td class="nr">22.08.1999</td><td>Przepis na <a href="#liscie">czarną wodę</a> napisany od nowa, bo poprzedni był za mocny.</td></tr></table>
+</div><div><div class="kam"><canvas width="160" height="120" data-kam aria-label="Obraz z kamery przy akwarium"></canvas><p>Mój zbiornik <span class="mig" style="color:#cc0000">na żywo</span>. Nowe zdjęcie co 10 sekund.</p><p><a href="#kamera">Większy obraz</a></p></div>
+<p style="text-align:center;margin-top:12px"><a href="#ksiega"><img src="a/koperta.gif" width="48" height="40" alt=""><span style="display:block">Wpisz się do Księgi!</span></a></p></div></div></section>
+
+<section class="str" id="ryby" hidden><h1><img src="a/t1.gif" alt="Ryby do czarnej wody"></h1><div class="pole1"><p>Wszystkie cztery miałem albo mam u siebie. Podaję wartości, przy których czują się dobrze, a nie takie, przy których jeszcze żyją.</p><form id="fr" style="display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center"><b>Sprawdź swoją wodę:</b><label>pH <input class="pole" id="ph" size="4" value="6,5" inputmode="decimal"></label><label>temperatura <input class="pole" id="tc" size="4" value="26" inputmode="decimal"> &deg;C</label><button class="b98">Sprawdź</button></form></div>
+<table class="t ryby"><caption>Obsada</caption><thead><tr><th>Zdjęcie</th><th>Gatunek i uwagi</th><th>Dorasta do</th><th>pH</th><th>Temp.</th></tr></thead><tbody id="tr"></tbody></table></section>
+
+<section class="str" id="liscie" hidden><h1><img src="a/t2.gif" alt="Liście i szyszki"></h1><div class="dwie" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,182px),auto))"><div class="pole1"><p>W Rio Negro woda przepływa przez zalany las i naciąga jak herbata. W domu robi się to samo, tylko wolniej.</p><ol style="padding-left:22px;margin:0 0 8px"><li><b>Zbierz liście dębu</b> jesienią, brązowe i suche, prosto z drzewa albo świeżo opadłe. Z dala od drogi i pól.</li><li><b>Wysusz je</b> w przewiewnym miejscu przez dwa tygodnie. Zielony liść gnije, brązowy barwi.</li><li><b>Przelej wrzątkiem.</b> Wtedy szybciej toną.</li><li><b>Dodaj szyszki olchy:</b> jedna na 10 litrów. Zacznij od połowy porcji i poczekaj tydzień.</li><li><b>Wymieniaj</b> liście, gdy zostanie z nich sama siateczka. Kiryski i krewetki pomogą.</li></ol></div><div><img class="fot" src="a/szyszki.jpg" width="180" height="120" alt="Liście dębu i szyszki olchy"><p class="maly" style="margin-top:4px">Porcja na mój zbiornik.<br>Położone wprost na skanerze.</p></div></div>
+<table class="t"><caption>Zanim wrzucisz wiadro szyszek</caption><tr><th>Twardość węglanowa (KH)</th><th>Co się stanie</th></tr><tr><td class="nr">0-1</td><td>pH może spaść szybko i mocno. Mierz codziennie, dodawaj po jednej szyszce.</td></tr><tr><td class="nr">2-4</td><td>Kolor od razu, pH schodzi powoli. Najbezpieczniej.</td></tr><tr><td class="nr">powyżej 4</td><td>Woda będzie brązowa, ale pH prawie nie drgnie. Najpierw zmiękcz ją deszczówką lub wodą z filtra osmotycznego.</td></tr></table>
+<p style="text-align:center"><img src="a/budowa.gif" alt="Dział w budowie"><br><span class="maly">Rośliny dopiszę, jak Anka odda mi książkę.</span></p></section>
+
+<section class="str" id="kamera" hidden><h1><img src="a/t3.gif" alt="Podgląd zbiornika"></h1><div class="dwie" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))"><div class="kam" style="max-width:334px"><canvas width="320" height="240" data-kam aria-label="Obraz z kamery przy akwarium"></canvas><div class="rz"><button class="b98" id="odsw">Odśwież</button><button class="b98" id="lampa">Zapal światło</button><span id="kst" role="status"></span></div></div>
+<table class="t"><caption>Co widać</caption><tr><th>Zbiornik</th><td>120x40x50 cm, czyli 240 litrów</td></tr><tr><th>Ryby</th><td>14 neonów, 2 skalary, 5 kirysków</td></tr><tr><th>Korzeń</th><td>z żwirowni pod Wartą, gotowany w wannie</td></tr><tr><th>Światło</th><td>od 8:00 do 22:00, potem ryby śpią</td></tr></table></div><div class="pole1"><p>Kamera daje 160x120 punktów i trochę śnieży, zwłaszcza po ciemku. Jeżeli nie widać skalarów, siedzą za korzeniem.</p></div></section>
+
+<section class="str" id="kalkulator" hidden><h1><img src="a/t4.gif" alt="Kalkulator litrów"></h1><div class="pole1"><p>Sklep podaje litry liczone po zewnętrznych ściankach. Prawdziwej wody jest mniej, bo dochodzi piasek i 5 cm powietrza u góry.</p></div>
+<form class="kam" id="fk" style="max-width:380px;padding:10px 12px"><div class="fm"><label for="ka">Długość (cm):</label><input class="pole" id="ka" value="120" size="6" inputmode="decimal"><label for="kb">Szerokość (cm):</label><input class="pole" id="kb" value="40" size="6" inputmode="decimal"><label for="kc">Wysokość (cm):</label><input class="pole" id="kc" value="50" size="6" inputmode="decimal"><label for="kd">Warstwa piasku (cm):</label><input class="pole" id="kd" value="5" size="6" inputmode="decimal"></div><div class="wyn" id="kw" role="status"></div><p id="ko"></p><p style="text-align:right"><button class="b98">Policz</button></p></form></section>
+
+<section class="str" id="ksiega" hidden><h1><img src="a/t5.gif" alt="Księga Gości"></h1><form class="kam" id="fg" style="padding:10px 12px;margin-bottom:12px;max-width:460px"><div class="fm"><label for="gi">Imię lub ksywa:</label><input class="pole" id="gi" maxlength="40"><label for="gm">Skąd piszesz:</label><input class="pole" id="gm" maxlength="40"><label for="gt">Wpis:</label><textarea class="pole" id="gt" rows="4" maxlength="600"></textarea></div><p style="text-align:right;margin-top:8px"><button class="b98">Dopisz</button> <button type="reset" class="b98">Wyczyść</button></p><p class="maly">Twój wpis zobaczysz tylko na tym komputerze.</p></form><div class="pole1" id="wp"></div></section>
+
+<section class="str" id="linki" hidden><h1><img src="a/t6.gif" alt="Linki i Pierścień Wodny"></h1><table class="t"><caption>Dokąd dalej</caption><tr><td><img src="a/kulka.gif" alt=""> <a href="#brak">Sumy i spółka</a></td><td>Paweł wie o kiryskach więcej niż książki. To jego kamera.</td></tr><tr><td><img src="a/kulka.gif" alt=""> <a href="#brak">Rośliny z drugiej półki</a></td><td>Anka z Krosna hoduje kryptokoryny w słoikach po ogórkach.</td></tr><tr><td><img src="a/kulka.gif" alt=""> <a href="#brak">Atlas skalarów</a></td><td>Skany z trzech czasopism, długo się wczytuje, ale warto.</td></tr></table>
+<div class="pole1 ring"><p><img src="a/p3.gif" width="88" height="31" alt="Pierścień Wodny"></p><p>Ta strona należy do <b>Pierścienia Wodnego</b>, w którym jest 38 stron o akwariach.</p><p><button class="b98" data-ring>Poprzednia</button><button class="b98" data-ring>Losowa</button><button class="b98" data-ring>Następna</button></p></div><p>Chcesz link do mnie? Skopiuj przycisk: <img src="a/p4.gif" width="88" height="31" alt="Czarna Woda"></p></section>
+
+<section class="str" id="brak" hidden><h1><img src="a/t7.gif" alt="Nie ma takiej strony"></h1><div class="pole1"><p>Serwer nie odpowiada albo strona zmieniła adres. U Pawła zwykle znaczy to, że znowu przenosi się na inny darmowy hosting.</p><p>Spróbuj jutro po 22:00, wtedy taniej się dzwoni. <a href="#linki">Wróć do linków</a></p></div></section>
+
+<footer class="str stopa"><span data-srodek>Ostatnia aktualizacja: 17 października 1999 | &copy; 1999 Tomek. Zdjęcia można brać, byle z podpisem.</span><br><img src="a/p1.gif" width="88" height="31" alt="Zrobione w Notatniku"><img src="a/p2.gif" width="88" height="31" alt="Oglądaj w 800x600"><a href="#linki"><img src="a/p3.gif" width="88" height="31" alt="Pierścień Wodny"></a><div class="miernik" role="img"></div></footer>
+</main></div>
+<dialog class="wyp" id="dlg" aria-labelledby="dt"><h2 id="dt">Czarna Woda</h2><div><svg width="32" height="32" viewBox="0 0 32 32" shape-rendering="crispEdges"><path d="M15 2h2l13 26v2H2v-2z" fill="#ffff00" stroke="#000" stroke-width="2"/><path d="M14 11h4v9h-4zM14 23h4v3h-4z"/></svg><span id="dm"></span></div><p><button class="b98" id="dok">OK</button></p></dialog>
+<script src="plytki.js"></script><script src="czarna-woda.js"></script></body></html>

@@ -1,0 +1,6 @@
+Fonty "Ostry ..." to bitmapowe pochodne wolnych krojów, pod zmienionymi nazwami. Powstały skryptem scripts/ostry_font.py.
+"Ostry ..." fonts are one-bit bitmap derivatives of free typefaces, renamed. Generated with scripts/ostry_font.py.
+
+Ostry Sans, Ostry Waski                  <- DejaVu Sans, DejaVu Sans Condensed    LICENSE-DejaVu.txt
+Ostry Gro, Ostry Szeryf, Ostry Mono      <- Liberation Sans, Serif, Mono          LICENSE-Liberation.txt (SIL OFL 1.1)
+Silkscreen PL                            <- Silkscreen                            OFL-Silkscreen.txt (SIL OFL 1.1)

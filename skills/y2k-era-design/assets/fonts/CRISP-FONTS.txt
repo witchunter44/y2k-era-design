@@ -1,0 +1,5 @@
+"Crisp ..." fonts are one-bit bitmap derivatives of free typefaces, under new names. Generated with scripts/crisp_font.py.
+
+Crisp Sans, Crisp Narrow                  <- DejaVu Sans, DejaVu Sans Condensed    LICENSE-DejaVu.txt
+Crisp Grotesk, Crisp Serif, Crisp Mono    <- Liberation Sans, Serif, Mono          LICENSE-Liberation.txt (SIL OFL 1.1)
+Silkscreen PL                             <- Silkscreen                            OFL-Silkscreen.txt (SIL OFL 1.1)
