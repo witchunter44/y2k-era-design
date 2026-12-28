@@ -22,11 +22,11 @@ Po lewej gładki wynik, zanim skill nauczył się pikseli. Po prawej wynik po zm
 | Portale, sklepy, strony gier i zabawek | 1998-2003 |
 | Skórki bitmapowe i chromowe do odtwarzaczy i małych programów | 1998-2005 |
 | Interfejsy okienkowe w duchu 2001 | 2001-2005 |
-| Futuryzm Y2K: przezroczysty plastik i chrom | 1997-2003 |
+| Futuryzm Y2K: przezroczysty plastik, kapsuły i chrom | 1997-2003 |
+| UrBling: chrom, cegła, gotyk i szablon | 2000-2008 |
 | Frutiger Aero i Web 2.0 | 2004-2009 |
-| Plakaty Frutiger Metro i UrBling | 2000-2010 |
 
-<p align="center"><img src="docs/styles.png" width="820" alt="Dwie skórki odtwarzacza, okno z 2002, szklane okno, strona Web 2.0 i dwa plakaty"></p>
+<p align="center"><img src="docs/styles.png" width="820" alt="Dwie skórki odtwarzacza, okno z 2002, szklane okno, strona warsztatu z felgami z 2004 i strona przezroczystego radia z 2001"></p>
 
 ## Przykład
 
@@ -68,7 +68,7 @@ Agent uruchamia je sam, ale działają też z terminala.
 | `crisp_font.py` | robi z dowolnego TTF 1-bitowy font na jeden rozmiar |
 | `age.py` | postarza obraz: paleta, dithering, 16 bitów, stary JPG, skan wydruku |
 | `bake.py` | zamienia gradienty i przyciski z CSS na prawdziwe bitmapy |
-| `textures.py`, `gifs.py`, `vectors.py` | kafelki, przyciski 88x31 i liczniki, motywy na plakaty |
+| `textures.py`, `gifs.py`, `vectors.py` | kafelki, przyciski 88x31 i liczniki, motywy wektorowe |
 | `measure.py` | mierzy gradienty i palety na zrzutach |
 | `check_era.py`, `shoot.py` | szukają anachronizmów i rozmytego tekstu |
 

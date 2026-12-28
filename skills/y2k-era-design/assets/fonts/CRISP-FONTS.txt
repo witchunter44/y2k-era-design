@@ -3,3 +3,7 @@
 Crisp Sans, Crisp Narrow                  <- DejaVu Sans, DejaVu Sans Condensed    LICENSE-DejaVu.txt
 Crisp Grotesk, Crisp Serif, Crisp Mono    <- Liberation Sans, Serif, Mono          LICENSE-Liberation.txt (SIL OFL 1.1)
 Silkscreen PL                             <- Silkscreen                            OFL-Silkscreen.txt (SIL OFL 1.1)
+
+Unchanged typefaces, basic Latin subset:
+Michroma                                  <- Michroma Project                      OFL-Michroma.txt (SIL OFL 1.1)
+Black Ops One                             <- Black-Ops Project                     OFL-BlackOpsOne.txt (SIL OFL 1.1)

@@ -1,10 +1,16 @@
-# Graphics: posters, banners, covers, wallpapers
+# Graphic styles: Y2K futurism, UrBling, Metro, McBling
 
-Tool: `scripts/vectors.py` as a Python module. See the order of layers in `assets/specimens/posters.py` (it generates `metro.svg` and `urbling.svg`). The result is SVG; for print or publishing make a PNG with `shoot.py file.svg --sizes 1200x1700`.
+Y2K futurism and UrBling carry whole websites; start from the specimens `futurism.html` and `urbling.html`. Metro and McBling live mostly in posters, banners, covers and wallpapers.
+
+**The object first, the ornament second.** In both page styles the strength comes from one 3D object rendered from the subject of the project (a wheel, a radio), not from vector decoration. A page or poster made only of flat ornaments (wings, splats, flourishes) looks like clip art. If there is time for one thing, spend it on the render.
+
+## Vector graphics
+
+Tool: `scripts/vectors.py` as a Python module; the order of layers is given with each style below. The result is SVG; for print or publishing make a PNG with `shoot.py file.svg --sizes 1200x1700`.
 
 Show a finished poster in two versions: clean, and after `age.py --printed` (paper, shifted inks, dust).
 
-Fonts: the specimens take them from jsdelivr. When the environment has no access to the CDN, install the package (`npm i @fontsource/pirata-one`) and give the path to the woff2 file in `@font-face`. An SVG inserted with `<img>` will not load a font from the network, so for a web page hand over a PNG or paste the SVG into the code.
+Fonts: install the package (`npm i @fontsource/pirata-one`) and give the path to the woff2 file in `@font-face`. An SVG inserted with `<img>` will not load a font from the network, so for a web page hand over a PNG or paste the SVG into the code.
 
 Gradient ids in SVG must be unique when several graphics land on one page. Add a prefix.
 
@@ -28,7 +34,15 @@ Gradient ids in SVG must be unique when several graphics land on one page. Add a
 
 **Principle:** a crest against a dirty city. A central emblem, symmetry, weight, wear.
 
-**Layers:** radial gradient with a warm centre → rays → clouds of dirt (noise) → halftone from the bottom → skyline with lamps and wires → tribal at the sides → wings → shield → title in blackletter → splats with drips → a worn stamp.
+**As a website** (`assets/specimens/urbling.html`):
+- Hero: a real place, rendered: brick wall, wet floor, one warm light behind the object. The object is chrome, has studs or engraving, and reflects both cold white and orange. `wheel.pov` shows how: bright panels behind the camera make the chrome.
+- Title: `prerender.py --letters`, then `title-chrome.pov` twice (letters and mask), then a black outline of about 6 px and a gold one of 3 px outside it. Let it overlap the object.
+- Menu: riveted metal plates with engraved stencil type, lit orange on hover.
+- Around it: treadplate as the page tile, thin gold lines, a news strip in stencil, black content boxes.
+- What people used it for: a price builder, a shoutbox, opening hours. In 2004 the front page would often be a Flash intro: a loading bar, a flash, the title slams in.
+- The object reacts: a push makes the wheel spin faster, friction slows it down.
+
+**As a poster, layers:** radial gradient with a warm centre → rays → clouds of dirt (noise) → halftone from the bottom → skyline with lamps and wires → tribal at the sides → wings → shield → title in blackletter → splats with drips → a worn stamp.
 
 **Colours:** black `#120806`, concrete grey, sepia, rust `#C8701E`, yellow `#D89A18`, deep red `#7C1408`, bone `#E4DCCB`. Cold colours only as an exception.
 
@@ -44,10 +58,12 @@ Gradient ids in SVG must be unique when several graphics land on one page. Add a
 
 - Shapes: capsule, lens, ring, rounded triangle; joined by "bridges" like drops of mercury.
 - Material: silver with a blue reflection of the sky and a dark horizon line, clear plastic in ice, tangerine or lime.
-- The best method: a prerender from `assets/pov/capsule.pov` and `materials.inc`. When you draw by hand:
+- The best method: a prerender. `capsule.pov` for buttons, `pod.pov` for the main object (a blob of tinted plastic with an opaque core you can see through it), `materials.inc` for metal and light.
+- As a website (`assets/specimens/futurism.html`): the background of the page continues the background of the render, the object turns by itself, capsules are the navigation, and the visitor can change the colour of the plastic. One working gadget that belongs to the object (here a tuner) beats three paragraphs.
+- When you draw by hand:
 - Chrome, stops downwards: `#FFFFFF`, `#C9D3E0`, `#7E8DA3`, `#2B3444` (the horizon line, sharp), `#A9B7C9`, `#F4F8FC`.
 - Extras: crosshairs, dot grids, arrows, crosses, version numbers, codes, 7-8 px captions in the corners.
-- Type: wide and technical: Eurostile Extended, Bank Gothic, Handel Gothic; today Michroma or Syncopate. Small, with a lot of air around it.
+- Type: wide and technical: Eurostile Extended, Bank Gothic, Handel Gothic; today Michroma (in `assets/fonts`) or Syncopate. Small, with a lot of air around it.
 - Colours: silver, white, icy blue, one acid accent.
 
 ## McBling, c. 2003-2007

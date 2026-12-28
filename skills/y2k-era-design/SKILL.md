@@ -46,7 +46,9 @@ Read the file for the chosen dialect. One project speaks one dialect.
 | A homepage, portal, game site, children's site (1996-2003) | `references/websites-1996-2003.md` | `assets/kits/web1999.css`, `assets/specimens/web1999.html` |
 | An app, player, tool, panel (1998-2009) | `references/programs-and-skins.md` | `skin.css`, `luna.css` or `aero.css` and their specimens |
 | Frutiger Aero, glass, Web 2.0, a product page (2004-2009) | `references/aero-web20.md` | `aero.css`, `web20.css` |
-| A poster, banner, cover: Y2K, Metro, UrBling, McBling | `references/graphics.md` | `scripts/vectors.py`, `assets/specimens/posters.py` |
+| A page in Y2K futurism (1997-2003): clear plastic, chrome, a lot of light | `references/graphics.md`, `references/pixels-and-prerenders.md` | `assets/specimens/futurism.html`, `assets/pov/pod.pov`, `capsule.pov` |
+| A page in UrBling / Urban Grunge (2000-2008): chrome, brick, blackletter, stencil | `references/graphics.md`, `references/pixels-and-prerenders.md` | `assets/specimens/urbling.html`, `assets/pov/wheel.pov`, `title-chrome.pov` |
+| A poster, banner, cover: Metro, UrBling, McBling | `references/graphics.md` | `scripts/vectors.py list` |
 
 For 1996-2004 always read `references/pixels-and-prerenders.md`: it holds the method that keeps the graphics from looking generated.
 
@@ -70,7 +72,7 @@ python scripts/age.py photo.png -o photo.jpg --year 1999                     # s
 python scripts/bake.py skin.html -o done.html                                # CSS -> 1:1 bitmaps with dithering
 python scripts/textures.py list             # paper, wood, metal, water, carbon, clouds...
 python scripts/gifs.py -h                   # 88x31 buttons, counter digits, dividers, "under construction"
-python scripts/vectors.py list              # posters: flourishes, ribbons, splats, skyline, wings; Aero scenes
+python scripts/vectors.py list              # flourishes, ribbons, splats, skyline, wings; Aero scenes
 python scripts/svg_to_gif.py drawings.html -o images/ --matte 462014         # your own SVG drawings -> GIFs
 python scripts/inline.py page.html -o done.html                              # everything in one HTML file
 ```

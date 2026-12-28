@@ -46,7 +46,10 @@ python scripts/prerender.py spin.pov -o mail.gif --size 48x40 --frames 12 --alph
 |---|---|
 | `capsule.pov` | a Y2K button: clear plastic in chrome, colour through KR KG KB, lit state LIT=1 |
 | `title-water.pov` | a metal title mirrored in water, 6-8 frames of waves; NIGHT=1 for a cold version |
+| `title-chrome.pov` | chiselled chrome letters with a warm horizon, plus a mask for outlines; for blackletter and stencil |
 | `spin.pov` | a spinning envelope, @, globe, arrow, star |
+| `wheel.pov` | a studded chrome wheel in a brick garage, 8 frames; ANG, SIDE, LOOK set the framing |
+| `pod.pov` | a three-lobed body of clear plastic in a ring, 12 frames; ANG and SIDE set the framing |
 | `example-jar/` | a larger example: specimens sunk in jars as navigation, dark and lit state, motion |
 | `materials.inc` | chrome, gold, brass, plastic, two skies for reflections, light from the upper left |
 
@@ -58,6 +61,8 @@ Rules:
 5. **Two states** for navigation: dark (a still GIF) and lit (animated, 8 frames of 120-160 ms).
 6. **Add text after rendering** in 1-bit type (`--label`), as in a graphics program.
 7. **Animate little and in a loop**: 6-12 frames. `age.animation` keeps the dithering in place so that the background does not crawl.
+
+**A large animation on a page** (the wheel, the pod): save frame 0 as one JPG, cut the moving rectangle out of every frame, put the cuts side by side in a second JPG and move `background-position` by whole frames. Twelve frames of 367x319 px weigh about 250 KB. Both specimens do it this way.
 
 When POV-Ray is unavailable: a drawing in SVG with real light and texture, then `svg_to_gif.py`. Tell the user the result will be flatter.
 

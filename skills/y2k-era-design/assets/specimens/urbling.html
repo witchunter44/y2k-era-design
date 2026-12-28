@@ -1,0 +1,49 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Spinner 43 - wheels and chrome (UrBling, 2004)</title>
+<link rel="stylesheet" href="../fonts/crisp.css"><script src="../js/crisp.js"></script><link rel="stylesheet" href="../kits/web1999.css">
+<style>
+/* Passport: 2004, a wheel workshop, made by the owner's cousin in Photoshop, 3D program and Flash. 800x600 or 1024x768.
+   Object: a chrome wheel you can push. Pictures: assets/pov/wheel.pov and title-chrome.pov, aged with age.py --year 2004. */
+@font-face{font-family:"Black Ops One";src:url(../fonts/BlackOpsOne.woff2) format("woff2")}
+:root{--bg:#171312;--text:#e8e0d4;--link:#ffb040;--vlink:#ffb040;--alink:#fff;--bar:#2a211d;--bar-text:#ffc450;--rule:#c88c32;--stencil:"Black Ops One",Impact,sans-serif}
+body{background:#1c1817 url(urbling/treadplate.jpg);color:var(--text)} a:visited{color:var(--vlink)}
+#page{width:760px;max-width:100%;margin:0 auto;background:#120e0d;border:solid var(--rule);border-width:0 1px;overflow:hidden}
+.hero{position:relative;height:400px;overflow:hidden;background:#200c06} .scene{position:absolute;left:0;top:0;width:760px;height:400px;background:url(urbling/garage.jpg)}
+.wheel{position:absolute;left:378px;top:129px;width:219px;height:219px;padding:0;border:0;background:url(urbling/wheel.jpg) 0 0;clip-path:ellipse(106px 106px at 110px 110px);cursor:pointer} .wheel:focus-visible{outline:0;box-shadow:inset 0 0 0 3px #ffc450}
+[data-finish=gold] .wheel{filter:sepia(.9) saturate(2.3) hue-rotate(-8deg)} [data-finish=black] .wheel{filter:brightness(.55) contrast(1.35) saturate(.6)}
+.title{position:absolute;left:8px;top:2px;display:block} .title img{display:block}
+.plates{position:absolute;left:22px;top:176px;display:grid;gap:9px;margin:0;padding:0;list-style:none}
+.plate{display:block;box-sizing:border-box;width:158px;height:32px;font:16px/28px var(--stencil);text-align:center;color:#1c1613;text-shadow:0 1px 0 #d8d2c6;text-decoration:none;border:2px solid;border-color:#e6e0d4 #38302b #2c2521 #cfc8bb;outline:1px solid #0a0706;background:radial-gradient(circle at 7px 7px,#fff 1px,#37302b 1px 2.5px,transparent 3px),radial-gradient(circle at calc(100% - 7px) 7px,#fff 1px,#37302b 1px 2.5px,transparent 3px),linear-gradient(rgba(255,255,255,.35),rgba(0,0,0,.38)),url(urbling/metal.jpg)} .plate:visited{color:#1c1613}
+@media(hover:hover){.plate:hover{color:#5a0c00;text-shadow:0 1px 0 #ffc878;background:linear-gradient(#ffb558,#d2590e 55%,#8c2c04)}} .plate:active{color:#5a0c00;background:linear-gradient(#8c2c04,#d2590e);border-color:#2c2521 #e6e0d4 #e6e0d4 #38302b}
+.hint{position:absolute;right:10px;bottom:7px;margin:0;color:#ffc450;font:10px/12px var(--t10)}
+.news{border:solid var(--rule);border-width:1px 0;background:#0c0908;color:#ffc450;font:17px/26px var(--stencil);white-space:nowrap;overflow:hidden;margin:0}
+.cols{display:grid;grid-template-columns:1fr 236px;gap:14px;padding:14px} h2{font:17px/20px var(--stencil);color:#ffc450;margin:0 0 6px;border-bottom:1px solid #5c4020;padding-bottom:3px} section{margin-bottom:16px}
+.tbl{width:100%;border-color:#5a4c40 #000 #000 #5a4c40;background:#0c0908} .tbl th,.tbl td{border-color:#000 #4a3e34 #4a3e34 #000} .tbl th{background:#2a211d;color:#ffc450} .tbl td:last-child,.tbl th:last-child{text-align:right} .tbl td+td{white-space:nowrap}
+fieldset{border:1px solid #5c4020;margin:0 0 8px;padding:6px 8px 8px;display:flex;flex-wrap:wrap;gap:4px 14px} legend{color:#ffc450;padding:0 4px} label{display:inline-flex;align-items:center;gap:4px} input[type=radio]{accent-color:#d2590e;margin:0}
+.sum{display:flex;justify-content:space-between;align-items:center;background:#0c0908;border:1px solid #5c4020;padding:6px 8px;margin:0} .sum b{font:24px/26px var(--stencil);font-weight:400;color:#ffc450}
+.shouts{height:138px;overflow:auto;background:#0c0908;border:1px solid;border-color:#000 #4a3e34 #4a3e34 #000;padding:4px 6px;margin:0 0 6px;list-style:none} .shouts li{border-bottom:1px dotted #4a3e34;padding:3px 0;overflow-wrap:anywhere} .shouts b{color:#ffb040}
+.say{display:grid;grid-template-columns:1fr auto;gap:4px} .say .field:first-child{grid-column:1/3} .foot{border-top:1px solid var(--rule);padding:8px;text-align:center;color:#a89a88}
+@media(max-width:640px){.hero{height:auto;overflow:visible;background:none}.stage{position:relative;height:400px;overflow:hidden}.scene{left:calc(50% - 488px)}.title{left:0;right:0;top:4px}.title img{margin:0 auto}.plates{position:static;grid-template-columns:1fr 1fr;padding:10px;gap:8px}.plate{width:auto;height:42px;line-height:38px}.hint{bottom:6px;font:13px/16px var(--t13)}.cols{grid-template-columns:minmax(0,1fr);padding:12px 10px}label{min-height:40px}.shouts{height:180px}}
+</style></head><body><div id="page">
+<header class="hero" data-finish="chrome"><div class="stage"><div class="scene"><button class="wheel" id="wheel" aria-label="Push the wheel"></button></div>
+<h1 class="title" style="margin:0"><picture><source media="(max-width:640px)" srcset="urbling/title-small.png" width="341px" height="118px"><img src="urbling/title.png" width="501px" height="170px" alt="Spinner 43"></picture></h1><p class="hint">Click the wheel, give it a push!</p></div>
+<ul class="plates"><li><a class="plate" href="#build">Build a set</a></li><li><a class="plate" href="#rims">Rims</a></li><li><a class="plate" href="#shout">Shoutbox</a></li><li><a class="plate" href="#find">Find us</a></li></ul></header>
+<div class="news ticker"><span>NEW IN: 20 INCH SPINNERS / FREE FITTING EVERY SATURDAY / BRING YOUR OWN TIRES AND SAVE $15</span></div>
+<div class="cols"><main>
+<section id="build"><h2>Build a set</h2><fieldset id="size"><legend>Size</legend></fieldset><fieldset id="finish"><legend>Finish</legend></fieldset><p class="sum"><span>Set of four, fitted and balanced:</span><b id="sum" aria-live="polite"></b></p></section>
+<section id="rims"><h2>On the wall right now</h2><table class="tbl"><tr><th>Rim</th><th>Sizes</th><th>One piece</th></tr><tr><td><b>Crown</b><br>five spokes, a row of studs on each one, cover on its own bearing</td><td>18-20</td><td>$129</td></tr><tr><td><b>Halo</b><br>smooth dish with a studded lip</td><td>17-19</td><td>$98</td></tr><tr><td><b>Anvil</b><br>eight flat spokes, powder black, hides brake dust</td><td>17-20</td><td>$87</td></tr></table></section></main>
+<aside><section id="shout"><h2>Shoutbox</h2><ul class="shouts" id="shouts"></ul><form class="say" id="say"><input class="field" name="who" maxlength="16" placeholder="Name" aria-label="Name" required><input class="field" name="what" maxlength="90" placeholder="Say it" aria-label="Message" required><button class="b98" style="min-width:0">OK</button></form></section>
+<section id="find"><h2>Find us</h2>Behind the old bus depot, the gate with the wheel on it.<br>Mon-Fri 9-18, Sat 9-14.<br>Honk twice.</section></aside></div>
+<p class="foot" style="margin:0">&copy; 2004 Spinner 43. Site by Danny. Best viewed at 1024x768.</p></div>
+<script>
+(function(){var W=219,N=8,wheel=document.getElementById('wheel'),f=0,v=0,idle=matchMedia('(prefers-reduced-motion:reduce)').matches?0:.35;v=idle;
+/* The wheel moves in whole frames, 30 times a second. A push adds speed, friction takes it away. */
+setInterval(function(){v=Math.max(idle,v*.985-.002);f=(f+v)%N;wheel.style.backgroundPosition=-Math.floor(f)*W+'px 0'},33);wheel.onclick=function(){v=Math.min(2.6,v+1.5)};
+function radios(id,o,cb){var box=document.getElementById(id);o.forEach(function(x,i){var l=document.createElement('label'),r=document.createElement('input');r.type='radio';r.name=id;r.value=x[0];r.checked=i===x[2];if(x[3])r.checked=true;r.onchange=cb;l.append(r,x[1]);box.append(l)})}
+var S={17:87,18:104,19:118,20:129},F={chrome:0,gold:24,black:-11};
+function sum(){var s=document.querySelector('[name=size]:checked').value,k=document.querySelector('[name=finish]:checked').value;document.getElementById('sum').textContent='$'+(4*(S[s]+F[k])+40);document.querySelector('.hero').dataset.finish=k}
+radios('size',[[17,'17 in'],[18,'18 in'],[19,'19 in'],[20,'20 in',0,1]],sum);radios('finish',[['chrome','chrome',0,1],['gold','gold +$24'],['black','black -$11']],sum);sum();
+var list=document.getElementById('shouts');function say(a,b){var l=document.createElement('li'),n=document.createElement('b');n.textContent=a+': ';l.append(n,b);list.prepend(l)}
+[['Tino','got my Crowns on friday, they keep turning at the lights lol'],['Mags','do you do 16s? its for my mums car'],['Danny','16s on order, second week of June']].forEach(function(x){say(x[0],x[1])});
+/* Shouts live only until the page is closed. */
+document.getElementById('say').onsubmit=function(e){e.preventDefault();say(this.who.value.trim(),this.what.value.trim());this.what.value='';window.snapText&&snapText(list)}})();
+</script></body></html>

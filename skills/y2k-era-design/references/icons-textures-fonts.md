@@ -57,7 +57,7 @@ Up to 2004 start the stack with a bitmap font (`Crisp ...`, described in `pixels
 
 **Silkscreen PL** is Silkscreen (Jason Kottke, OFL licence) with Polish letters added. Use it at 8, 16, 24 px; at other sizes it blurs. For displays, 88x31 buttons, captions in skins and on pages from 2000-2004.
 
-Decorative OFL typefaces that include Central European letters (packages `@fontsource/...`): Varela Round (for VAG Rounded), Michroma (for Eurostile Extended), Pirata One (blackletter), Black Ops One (stencil), Hind and Istok Web (close to Frutiger), Patrick Hand and Kalam (handwriting), Alfa Slab One (heavy slab). Without those letters: Permanent Marker, Rock Salt, Syncopate and Comic Neue. Check that a font covers the user's language before you use it.
+Decorative OFL typefaces that include Central European letters (packages `@fontsource/...`): Varela Round (for VAG Rounded), Michroma (for Eurostile Extended), Pirata One (blackletter), Black Ops One (stencil), Hind and Istok Web (close to Frutiger), Patrick Hand and Kalam (handwriting), Alfa Slab One (heavy slab). Without those letters: Permanent Marker, Rock Salt, Syncopate and Comic Neue. Check that a font covers the user's language before you use it. `Michroma.woff2` and `BlackOpsOne.woff2` lie in `assets/fonts`, with basic Latin only; for other alphabets take the `latin-ext` file from the package.
 
 Orbitron, Audiowide and similar "futuristic" typefaces were made around 2010 and look it.
 

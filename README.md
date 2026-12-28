@@ -22,11 +22,11 @@ Left: smooth output before the skill learned about pixels. Right: after.
 | Portals, shops, game and toy sites | 1998-2003 |
 | Bitmap and chrome skins for players and small tools | 1998-2005 |
 | Window interfaces in the 2001 manner | 2001-2005 |
-| Y2K futurism: translucent plastic and chrome | 1997-2003 |
+| Y2K futurism: clear plastic, capsules and chrome | 1997-2003 |
+| UrBling: chrome, brick, blackletter and stencil | 2000-2008 |
 | Frutiger Aero and Web 2.0 gloss | 2004-2009 |
-| Frutiger Metro and UrBling posters | 2000-2010 |
 
-<p align="center"><img src="docs/styles.png" width="820" alt="Two music player skins, a 2002 window, a glass window, a Web 2.0 page and two posters"></p>
+<p align="center"><img src="docs/styles.png" width="820" alt="Two music player skins, a 2002 window, a glass window, a wheel workshop page from 2004 and a see-through radio page from 2001"></p>
 
 ## Example
 
@@ -68,7 +68,7 @@ The agent runs these on its own, but they also work from a terminal.
 | `crisp_font.py` | turns any TTF into a one-bit bitmap webfont for one size |
 | `age.py` | ages an image: palette, dithering, 16-bit colour, old JPG, printed-and-scanned look |
 | `bake.py` | bakes CSS gradients and buttons into real bitmaps |
-| `textures.py`, `gifs.py`, `vectors.py` | seamless tiles, 88x31 buttons and counters, poster motifs |
+| `textures.py`, `gifs.py`, `vectors.py` | seamless tiles, 88x31 buttons and counters, vector motifs |
 | `measure.py` | measures gradients and palettes in reference screenshots |
 | `check_era.py`, `shoot.py` | find anachronisms and blurred text |
 

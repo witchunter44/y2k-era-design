@@ -25,6 +25,6 @@ def main():
     t = re.sub(r'(<style[^>]*>)(.*?)(</style>)', lambda m: m.group(1) + css(m.group(2), b) + m.group(3), t, flags=re.S)
     t = re.sub(r'style="([^"]*url\([^"]*)"', lambda m: 'style="' + css(m.group(1), b) + '"', t)
     t = re.sub(r'<link[^>]+rel="stylesheet"[^>]*>', link, t); t = re.sub(r'<script[^>]*\ssrc="([^"]+)"[^>]*>\s*</script>', js, t)
-    t = re.sub(r'(<(?:img|source|audio|video|image|input)\b[^>]*?\s(?:src|href|poster)=")([^"]+)(")', lambda m: m.group(1) + (data_uri(b, m.group(2)) if is_local(m.group(2)) else m.group(2)) + m.group(3), t)
+    t = re.sub(r'(<(?:img|source|audio|video|image|input)\b[^>]*?\s(?:src|href|poster|srcset)=")([^"]+)(")', lambda m: m.group(1) + (data_uri(b, m.group(2)) if is_local(m.group(2)) else m.group(2)) + m.group(3), t)
     open(a.out, 'w', encoding='utf-8').write(t); print(a.out, os.path.getsize(a.out) // 1024, 'KB', '| not found: ' + ', '.join(sorted(set(missing))) if missing else '')
 if __name__ == '__main__': main()
